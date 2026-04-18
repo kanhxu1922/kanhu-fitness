@@ -1,0 +1,142 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f0f0f;
+    color: rgb(29, 198, 65);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 50px;
+    background: rgb(0, 0, 0);
+}
+
+header h1 {
+    color: #0d9b3a;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: white;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: url('https://images.unsplash.com/photo-1558611848-73f7eb4001a1') no-repeat center/cover;
+}
+
+.hero h2 {
+    font-size: 50px;
+}
+
+.hero button {
+    padding: 10px 20px;
+    background: #ff3c00;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* Plans */
+.plans {
+    padding: 50px;
+    text-align: center;
+}
+
+.card {
+    display: inline-block;
+    background: #1c1c1c;
+    margin: 10px;
+    padding: 20px;
+    width: 200px;
+}
+
+/* BMI */
+.bmi {
+    padding: 50px;
+    text-align: center;
+}
+
+.bmi input {
+    padding: 10px;
+    margin: 5px;
+}
+
+.arnold {
+    text-align: center;
+    padding: 50px;
+}
+
+.arnold img {
+    display: block;
+    margin: 20px auto;   /* THIS centers it */
+    width: 300px;
+    border-radius: 10px;
+}
+
+/* Form */
+.form-section {
+    padding: 50px;
+    text-align: center;
+}
+
+.form-section form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form-section input,
+.form-section select {
+    padding: 10px;
+    margin: 10px;
+    width: 250px;
+}
+
+.form-section button {
+    padding: 10px 20px;
+    background: #ff3c00;
+    border: none;
+    color: white;
+}
+
+/* Instagram */
+.instagram {
+    text-align: center;
+    padding: 40px;
+}
+
+.instagram a {
+    color: #ff3c00;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+<!-- Contact Us -->
+<section class="contact">
+    <h2>Contact Us</h2>
+    <p>Email: 
+        <a href="mailto:kanhxufitness@gmail.com">
+            kanhxufitness@gmail.com
+        </a>
+    </p>
+    <p>Phone: 
+        <a href="tel:+918109669522">
+            +91 8109669522
+        </a>
+    </p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 KANHXU FITNESS | All Rights Reserved</p>
+</footer>
